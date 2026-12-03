@@ -11,7 +11,7 @@ pluginManagement {
 // Foojay toolchain resolver — allows Gradle to auto-download JDK 21 when no
 // matching JDK is found locally (removes the need to pre-install a JDK).
 plugins {
-    id("org.gradle.toolchains.foojay-resolver-convention") version "0.9.0"
+    id("org.gradle.toolchains.foojay-resolver-convention") version "1.0.0"
 }
 
 rootProject.name = "kobol"
