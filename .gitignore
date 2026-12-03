@@ -87,6 +87,9 @@ compiler/src/graalvm/agent-output/
 # Kobol project-specific
 # ----------------------------------------------------------------------------
 
+# Tutorials are not ready for this repository yet.
+/tutorials/
+
 # Local environment — NEVER commit; use .env.example instead
 .env
 .env.local
@@ -148,6 +151,8 @@ graphify-out/
 # Internal working docs — not published (spec + README are committed)
 docs/ANALYSIS.md
 docs/IMPLEMENTATION_PLAN.md
+docs/CHALLENGE_FIX_PLAN.md
+extension/EXTENSION_UPGRADE_PLAN.md
 TODO.md
 NO-COMMIT.md
 # OpenCode AI assistant local config + plugins

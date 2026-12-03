@@ -3,17 +3,17 @@
 # Update a version here and every build file and FeatureDetector picks it up.
 
 [versions]
-kotlin        = "2.3.20"
-asm           = "9.7"
-lsp4j         = "0.23.1"
-slf4j         = "2.0.16"
-javalin       = "7.2.2"
-mongodb       = "5.2.0"
-jedis         = "5.1.0"
-junit         = "5.11.4"
-h2            = "2.2.224"
-graalvm-plugin   = "0.10.3"
-plugin-publish   = "1.3.0"
+kotlin        = "2.5.0"
+asm           = "9.11.1"
+lsp4j         = "1.0.0"
+slf4j         = "2.0.20"
+javalin       = "7.3.0"
+mongodb       = "5.15.0"
+jedis         = "8.1.0"
+junit         = "6.1.3"
+h2            = "2.5.252"
+graalvm-plugin   = "1.1.20"
+plugin-publish   = "2.2.1"
 
 [libraries]
 kotlin-metadata = { module = "org.jetbrains.kotlin:kotlin-metadata-jvm", version.ref = "kotlin" }

@@ -1,6 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.3.20" apply false
-    id("org.graalvm.buildtools.native") version "0.10.3" apply false
+    alias(libs.plugins.kotlin.jvm) apply false
+    alias(libs.plugins.graalvm.native) apply false
 }
 
 allprojects {
